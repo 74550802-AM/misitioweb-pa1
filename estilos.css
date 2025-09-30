@@ -1,0 +1,113 @@
+body{
+    background-image: url(imagenes/fondo.jpg);
+    margin: 10px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+  flex-wrap: wrap;
+}
+#cabecera{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo-redondiado {
+  border-radius: 50%; 
+}
+h1{
+     font-family: Arial, sans-serif; 
+  font-size: 3em; 
+  color: #007bff; 
+  text-shadow: 
+    1px 1px 0px rgba(0, 0, 0, 0.2), 
+    -1px -1px 0px rgba(255, 255, 255, 0.7); 
+}
+   
+
+.autor {
+            text-align: right;
+            font-size: 12px;
+            color: #666;
+        }
+
+.definiciones {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+ .card {
+            background-color: white;
+            padding: 15px;
+            border: 2px solid #ccc;
+            width: 30%;
+            min-width: 280px;
+            text-align: center;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+        }
+
+
+.card h3 {
+            margin-top: 0;
+            
+        }
+
+.html h3{
+    background-color: red;
+    color: white;
+}
+.css h3{
+    background-color: blue;
+     color: white;
+}
+.js h3 {
+    background-color: green;
+     color: white;
+}
+
+.html { 
+    border-color: red;
+    background-color: #FAEBB6;
+    field-sizing: content;  
+      }
+.css { 
+    border-color: blue; 
+    background-color: #DEEBFA;
+    field-sizing: content;
+    }
+.js { 
+    border-color: green; 
+    background-color: #BDFAAF;
+    field-sizing: content;
+    }
+
+.card img {
+            height: 200px;
+        }
+#casas{
+     width: 100%;
+  max-width: 600px; 
+  display: block; 
+  margin: 0 auto;
+}
+.resu{
+           
+            
+            align-items: center;
+            font-size: 16px;
+            text-align: center;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 0;
+            background-color: white; 
+            border: 1px solid #ccc; 
+            border-radius: 5px; 
+            padding: 20px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); 
+            max-width: 600px; 
+            width: 100%;
+            margin: auto;
+}
